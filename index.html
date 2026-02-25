@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter | Premium</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="container">
+        <h1>Currency Converter</h1>
+        
+        <div class="converter-card">
+            <div class="amount-section">
+                <label for="amount">Enter Amount</label>
+                <input type="number" id="amount" value="1" min="0">
+            </div>
+
+            <div class="currency-selectors">
+                <div class="selector-group from">
+                    <label>From</label>
+                    <div class="select-container">
+                        <img src="https://flagsapi.com/US/flat/64.png" alt="flag" id="from-flag">
+                        <select id="from-currency"></select>
+                    </div>
+                </div>
+
+                <div class="swap-icon">
+                    <i class="fas fa-exchange-alt"></i>
+                </div>
+
+                <div class="selector-group to">
+                    <label>To</label>
+                    <div class="select-container">
+                        <img src="https://flagsapi.com/IN/flat/64.png" alt="flag" id="to-flag">
+                        <select id="to-currency"></select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="result-section">
+                <div class="exchange-rate-text">1 USD = <span id="rate">82.00</span> INR</div>
+                <div class="final-amount" id="result">82.00</div>
+            </div>
+
+            <button id="get-rate-btn">Get Exchange Rate</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
